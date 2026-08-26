@@ -43,6 +43,12 @@ Analyze only.
 
 - Traffic and conversion data by channel, source, campaign, landing page, device, and geography; e-commerce performance; cohort and retention reporting; real-time active users.
 
+## Ad Radar
+
+Analyze only.
+
+- Competitor ad monitoring across Google Search, Google Display, Microsoft/Bing, and Meta — what competitors are running, where, and (for Meta) audience targeting, estimated reach, and go-live date sourced from the Meta Ad Library. No connected ad account required to track a competitor.
+
 ## Adsroid (cross-platform)
 
 - **Business Context** — a dedicated tool returns the full business identity behind an account (offer, positioning, audience, USPs, pain points), which every recommendation and generated ad copy is built on top of.
@@ -50,4 +56,4 @@ Analyze only.
 
 ## Coming soon
 
-Microsoft Ads, TikTok Ads, LinkedIn Ads, and Ad Radar (competitive ad intelligence) are on the roadmap for MCP, following the same Analyze/Manage/Build/Test model where applicable. Track live availability at [adsroid.com/mcp](https://adsroid.com/mcp).
+Microsoft Ads, TikTok Ads, and LinkedIn Ads are on the roadmap for MCP, following the same Analyze/Manage/Build/Test model where applicable. Track live availability at [adsroid.com/mcp](https://adsroid.com/mcp).
