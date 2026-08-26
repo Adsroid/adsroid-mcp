@@ -34,10 +34,10 @@ Most MCP servers wrap one platform, one account. Real media buyers and agencies 
 | Meta Ads | Analyze · Manage · Build · Test |
 | Google Search Console | Analyze |
 | Google Analytics 4 | Analyze |
+| Ad Radar (competitive intelligence) | Analyze |
 | Microsoft Ads | Coming soon |
 | TikTok Ads | Coming soon |
 | LinkedIn Ads | Coming soon |
-| Ad Radar (competitive intelligence) | Coming soon |
 
 See [tools-overview.md](./tools-overview.md) for what each capability category covers.
 
